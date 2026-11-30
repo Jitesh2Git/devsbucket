@@ -2,8 +2,6 @@
 
 A file drive built for developers. Upload, organise and share files like you would in Google Drive, then open any code or config file and edit it right in the browser, live with other people, with full version history.
 
-<!-- Demo video: on github.com, edit this file and drag the .mp4 onto this line. GitHub uploads it and puts a link here that plays inline. -->
-
 ## Why
 
 Google Drive works well for documents, but for code it gets in the way: to change one line in a `.env` or a config file you download it, edit it, upload it again and hope nobody changed it in the meantime. DevsBucket keeps the familiar drive (folders, sharing, trash) and adds what developers need: a real code editor, live collaboration, versions and diffs.
@@ -77,14 +75,40 @@ DevsBucket is a TypeScript monorepo with three apps that share one PostgreSQL da
 
 Files live in S3-compatible object storage (Garage locally). The browser uploads and downloads them directly with presigned URLs, so file data never passes through the app servers. Each change writes an activity row and a Postgres `NOTIFY` in the same transaction; the realtime server listens and tells the right browsers to refresh.
 
-<!-- Diagrams: add the exported images here, for example:
-![Architecture](docs/images/architecture.png)
-![Live editing](docs/images/live-editing.png)
-![Permission check](docs/images/permission-check.png)
-![Upload flow](docs/images/upload.png)
-![Sharing and notifications](docs/images/sharing-notifications.png)
-![Data model](docs/images/data-model.png)
--->
+## Excalidraw Diagrams
+
+###
+<img width="3823" height="8191" alt="tech_stack" src="https://github.com/user-attachments/assets/5b65273b-77ce-4996-93e1-c2398f78ca7c" />
+
+###
+<img width="3352" height="4012" alt="roles" src="https://github.com/user-attachments/assets/0e43c35f-4292-4e09-9a08-625345805ca9" />
+
+###
+<img width="4650" height="2394" alt="repo_structure" src="https://github.com/user-attachments/assets/3f038e91-970c-4e43-8814-5ac14f52cc11" />
+
+###
+<img width="5868" height="1878" alt="local_dev_environment" src="https://github.com/user-attachments/assets/f63bab54-18e8-4f84-b690-1c8931a448a2" />
+
+###
+<img width="7426" height="2983" alt="production_system" src="https://github.com/user-attachments/assets/7f8fd9a7-2bb2-4fc6-9b15-db23d2c924ba" />
+
+###
+<img width="9225" height="5504" alt="data_model" src="https://github.com/user-attachments/assets/221b4811-a241-48db-8018-3ddd00f6601c" />
+
+###
+<img width="5510" height="3730" alt="upload" src="https://github.com/user-attachments/assets/34f36554-ec78-48b2-acce-2364ce4a454a" />
+
+###
+<img width="6498" height="3071" alt="sharing_notifications" src="https://github.com/user-attachments/assets/c5d77bf3-321b-40c6-92ce-02f17e3e4503" />
+
+###
+<img width="4860" height="4570" alt="live_editing" src="https://github.com/user-attachments/assets/51eee056-a6f3-4148-a813-b77122283c07" />
+
+###
+<img width="3503" height="7386" alt="permission_check" src="https://github.com/user-attachments/assets/e17efc3c-7cd3-44ff-ab46-ed1965c53036" />
+
+###
+<img width="8437" height="2379" alt="deploy_pipeline" src="https://github.com/user-attachments/assets/293fd25c-097d-4fe4-982a-e7945f9e8858" />
 
 More detail, as Mermaid diagrams GitHub renders: [docs/diagrams.md](docs/diagrams.md).
 
